@@ -7,7 +7,7 @@ namespace UmbracoProject1.App_Plugins.FeedbackDashboard
     public class FeedbackDashboard : IDashboard
     {
         public string[] Sections => new[] { Constants.Applications.Content };
-
+        xyc
         public IAccessRule[] AccessRules
         {
             get 
